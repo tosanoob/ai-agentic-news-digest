@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-11-29T03:54:35.059199+00:00",
+  "window_start": "2026-11-26T03:54:35.059199+00:00",
+  "scan_date_ict": "2026-11-29",
+  "window_days": 3,
+  "status": "partial",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 10,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1430,
+      "dated": 1430,
+      "outside_window": 1430,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 0,
+      "dated": 0,
+      "outside_window": 0,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": false,
+      "error": "empty_feed_or_no_parseable_dates",
+      "shortlist_cap": 30,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 919,
+      "dated": 919,
+      "outside_window": 916,
+      "matched": 2,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 23,
+      "matched": 0,
+      "raw_rows": 2,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 2
+      },
+      "shortlisted": 0
+    }
+  ],
+  "raw_rows": 5,
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "feed_date": "2026-11-26T11:37:17+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "feed_date": "2026-11-26T05:05:36+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
