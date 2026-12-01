@@ -1,0 +1,421 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-01T12:08:08.550272+00:00",
+  "window_start": "2026-11-28T12:08:08.550272+00:00",
+  "scan_date_ict": "2026-12-01",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 5,
+      "matched": 2,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1433,
+      "dated": 1433,
+      "outside_window": 1430,
+      "matched": 1,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 2
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 872,
+      "dated": 872,
+      "outside_window": 0,
+      "matched": 292,
+      "raw_rows": 872,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 580,
+        "topic_filter": 71,
+        "source_shortlist_cap": 262
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 922,
+      "dated": 922,
+      "outside_window": 917,
+      "matched": 2,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 22,
+      "matched": 1,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 2
+      },
+      "shortlisted": 1
+    }
+  ],
+  "raw_rows": 888,
+  "candidate_count": 36,
+  "candidates": [
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+      "url": "https://arxiv.org/abs/2611.38092",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+      "url": "https://arxiv.org/abs/2611.38108",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+      "url": "https://arxiv.org/abs/2611.38183",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+      "url": "https://arxiv.org/abs/2611.38195",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TesseraKV: KV Paging via Co-retrieval",
+      "url": "https://arxiv.org/abs/2611.38220",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
+      "url": "https://arxiv.org/abs/2611.38242",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+      "url": "https://arxiv.org/abs/2611.38273",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
+      "url": "https://arxiv.org/abs/2611.38294",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+      "url": "https://arxiv.org/abs/2611.38305",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+      "url": "https://arxiv.org/abs/2611.38349",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+      "url": "https://arxiv.org/abs/2611.38363",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "What Compact MoE Models Reveal About Coding Harnesses",
+      "url": "https://arxiv.org/abs/2611.38385",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+      "url": "https://arxiv.org/abs/2611.38421",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
+      "url": "https://arxiv.org/abs/2611.38438",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "url": "https://arxiv.org/abs/2611.38444",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+      "url": "https://arxiv.org/abs/2611.38498",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+      "url": "https://arxiv.org/abs/2611.38588",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+      "url": "https://arxiv.org/abs/2611.38629",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+      "url": "https://arxiv.org/abs/2611.38637",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+      "url": "https://arxiv.org/abs/2611.38660",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+      "url": "https://arxiv.org/abs/2611.38759",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+      "url": "https://arxiv.org/abs/2611.38796",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "CLEAR: Converting PDFs Locally into Enriched, Agent-Ready Markdown for Reliable Retrieval",
+      "url": "https://arxiv.org/abs/2611.38876",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Can Code Carry Artistic Style? Executable Programs as Transferable Art",
+      "url": "https://arxiv.org/abs/2611.38908",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Seed-Evolve-X: Synthesizing Diverse Agentic Tasks through Multi-Strategy Evolution",
+      "url": "https://arxiv.org/abs/2611.38911",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+      "url": "https://arxiv.org/abs/2611.38972",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A multi-domain physical AI agent for operating energy systems",
+      "url": "https://arxiv.org/abs/2611.39146",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "When Local Guarantees Do Not Compose: Orchestrating Agentic Workflows under Shared Resource Constraints",
+      "url": "https://arxiv.org/abs/2611.39149",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+      "url": "https://arxiv.org/abs/2611.39259",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "You Don't Need Long Context, You Need the Record",
+      "url": "https://arxiv.org/abs/2611.39334",
+      "feed_date": "2026-12-01T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "feed_date": "2026-11-30T21:12:27+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "feed_date": "2026-11-30T19:59:59+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "feed_date": "2026-11-30T16:17:39+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "feed_date": "2026-11-30T15:10:01+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "feed_date": "2026-11-30T08:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+      "url": "https://arxiv.org/html/2605.10754",
+      "feed_date": "2026-11-29T18:42:55+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
