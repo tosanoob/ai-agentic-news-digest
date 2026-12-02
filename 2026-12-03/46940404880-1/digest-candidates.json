@@ -1,0 +1,430 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-02T18:28:00.236954+00:00",
+  "window_start": "2026-11-29T18:28:00.236954+00:00",
+  "scan_date_ict": "2026-12-03",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 0,
+      "matched": 3,
+      "raw_rows": 10,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 7
+      },
+      "shortlisted": 3
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1435,
+      "dated": 1435,
+      "outside_window": 1430,
+      "matched": 1,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 4
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 581,
+      "dated": 581,
+      "outside_window": 0,
+      "matched": 184,
+      "raw_rows": 581,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 397,
+        "topic_filter": 52,
+        "source_shortlist_cap": 154
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 923,
+      "dated": 923,
+      "outside_window": 916,
+      "matched": 2,
+      "raw_rows": 7,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 5
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 23,
+      "matched": 1,
+      "raw_rows": 2,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 1
+    }
+  ],
+  "raw_rows": 605,
+  "candidate_count": 37,
+  "candidates": [
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "feed_date": "2026-12-02T15:59:23+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "url": "https://arxiv.org/abs/2612.00018",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Relational State Memory: Remembering What Relationships Become",
+      "url": "https://arxiv.org/abs/2612.00020",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+      "url": "https://arxiv.org/abs/2612.00191",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "url": "https://arxiv.org/abs/2612.00262",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+      "url": "https://arxiv.org/abs/2612.00323",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+      "url": "https://arxiv.org/abs/2612.00339",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+      "url": "https://arxiv.org/abs/2612.00384",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+      "url": "https://arxiv.org/abs/2612.00411",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Measuring Session State Recovery for Crashed LLM Agents",
+      "url": "https://arxiv.org/abs/2612.00477",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.00565",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Benchmarking Continual Learning in Orchestration Agents",
+      "url": "https://arxiv.org/abs/2612.00604",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
+      "url": "https://arxiv.org/abs/2612.00613",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+      "url": "https://arxiv.org/abs/2612.00693",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery",
+      "url": "https://arxiv.org/abs/2612.00733",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "url": "https://arxiv.org/abs/2612.00750",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Complexity as Change Cost: A Unified Software Complexity Model and the Solvability Boundary of AI Coding Agents",
+      "url": "https://arxiv.org/abs/2612.00752",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.00802",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+      "url": "https://arxiv.org/abs/2612.00870",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "ArkBench: Can Agents Discover Synergy in Combinatorial Decision Spaces?",
+      "url": "https://arxiv.org/abs/2612.00888",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+      "url": "https://arxiv.org/abs/2612.00909",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations",
+      "url": "https://arxiv.org/abs/2612.00963",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.00978",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+      "url": "https://arxiv.org/abs/2612.01018",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load",
+      "url": "https://arxiv.org/abs/2612.01076",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "url": "https://arxiv.org/abs/2612.01122",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents",
+      "url": "https://arxiv.org/abs/2612.01127",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
+      "url": "https://arxiv.org/abs/2612.01133",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026",
+      "url": "https://arxiv.org/abs/2612.01141",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+      "url": "https://arxiv.org/abs/2612.01196",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "url": "https://arxiv.org/abs/2612.01212",
+      "feed_date": "2026-12-02T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "feed_date": "2026-12-01T22:10:45+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "feed_date": "2026-11-30T21:12:27+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "feed_date": "2026-11-30T19:59:59+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "feed_date": "2026-11-30T15:10:01+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "feed_date": "2026-11-30T08:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+      "url": "https://arxiv.org/html/2605.10754",
+      "feed_date": "2026-11-29T18:42:55+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
