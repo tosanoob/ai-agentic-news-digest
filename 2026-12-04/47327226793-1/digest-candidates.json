@@ -1,0 +1,439 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-04T11:39:57.963922+00:00",
+  "window_start": "2026-12-01T11:39:57.963922+00:00",
+  "scan_date_ict": "2026-12-04",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 0,
+      "matched": 4,
+      "raw_rows": 10,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 6
+      },
+      "shortlisted": 4
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1444,
+      "dated": 1444,
+      "outside_window": 1433,
+      "matched": 2,
+      "raw_rows": 11,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 9
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 419,
+      "dated": 419,
+      "outside_window": 0,
+      "matched": 148,
+      "raw_rows": 419,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 271,
+        "topic_filter": 41,
+        "source_shortlist_cap": 118
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 927,
+      "dated": 927,
+      "outside_window": 921,
+      "matched": 1,
+      "raw_rows": 6,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 5
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 22,
+      "matched": 1,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 2
+      },
+      "shortlisted": 1
+    }
+  ],
+  "raw_rows": 449,
+  "candidate_count": 38,
+  "candidates": [
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "url": "https://arxiv.org/abs/2612.04538",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Intelligence as a Resource",
+      "url": "https://arxiv.org/abs/2612.04545",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+      "url": "https://arxiv.org/abs/2612.04590",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Game-Integrated On-Device Gaming Assistant",
+      "url": "https://arxiv.org/abs/2612.04595",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "url": "https://arxiv.org/abs/2612.04598",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+      "url": "https://arxiv.org/abs/2612.04639",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04688",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "url": "https://arxiv.org/abs/2612.04775",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "url": "https://arxiv.org/abs/2612.04820",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "url": "https://arxiv.org/abs/2612.04824",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "url": "https://arxiv.org/abs/2612.04831",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools",
+      "url": "https://arxiv.org/abs/2612.04866",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://arxiv.org/abs/2612.04874",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "url": "https://arxiv.org/abs/2612.04935",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "url": "https://arxiv.org/abs/2612.04936",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04946",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+      "url": "https://arxiv.org/abs/2612.04978",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.05065",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+      "url": "https://arxiv.org/abs/2612.05074",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+      "url": "https://arxiv.org/abs/2612.05121",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+      "url": "https://arxiv.org/abs/2612.05127",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+      "url": "https://arxiv.org/abs/2612.05143",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "url": "https://arxiv.org/abs/2612.05164",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+      "url": "https://arxiv.org/abs/2612.05225",
+      "feed_date": "2026-12-04T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "feed_date": "2026-12-04T01:29:34+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "feed_date": "2026-12-03T23:47:58+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "feed_date": "2026-12-03T20:05:47+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "feed_date": "2026-12-03T15:55:32+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "feed_date": "2026-12-02T20:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "feed_date": "2026-12-02T18:22:05+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "feed_date": "2026-12-02T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "feed_date": "2026-12-03T19:21:28+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
