@@ -1,0 +1,51 @@
+{
+  "digest_date": "2026-12-04",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 04/12/2026\n\n- **OpenAI Agents SDK 1.0 alpha.3 đưa Codex harness vào Python** (2026-12-02). Codex trở thành loop mặc định trong namespace openai_agents; Classic vẫn tồn tại, checkpoint có thể tiếp tục trên worker khác. Bản alpha chỉ phát hành qua GitHub. [Phân tích](../articles/openai-agents-sdk-v1-codex-alpha3-dec2026/initial.md) · [Nguồn](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3)\n- **Claude Code 2.1.335: MCP connector, harness audit và Interrupt hook** (2026-12-03). CLI thêm đăng ký remote MCP thành connector, audit harness cũ và hook phân biệt nguồn ngắt lượt; tăng kiểm soát local MCP trong tổ chức. [Phân tích](../articles/claude-code-v2-1-335-dec2026/initial.md) · [Nguồn](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)\n- **Agent Control as Code: chính sách khai báo xuyên các lớp runtime** (2026-12-02). Preprint đề xuất hợp đồng chính sách gồm hard policies, mandates, tenets và obligations; kiểm chứng bounded states và thử nghiệm preflight có cấu trúc. [Phân tích](../articles/agent-control-as-code-dec2026/initial.md) · [Nguồn](https://arxiv.org/abs/2612.03493)\n\nCoverage: 5/5 nguồn · 437 dòng raw · 37 shortlist · 3 bài chọn (2 từ web bổ sung). Snapshot lúc 05:17 ICT, phạm vi chưa đầy đủ. [Log](https://github.com/tosanoob/ai-agentic-news-digest/blob/candidate-log/2026-12-04/latest.json).\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "openai-agents-sdk-v1-codex-alpha3-dec2026",
+        "update_id": "initial",
+        "title": "OpenAI Agents SDK 1.0 alpha.3 đưa Codex harness vào Python",
+        "event_date": "2026-12-02",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+        "source_urls": [
+          "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+        ],
+        "change_summary": "Codex trở thành loop mặc định trong namespace openai_agents; Classic vẫn tồn tại, checkpoint có thể tiếp tục trên worker khác. Bản alpha chỉ phát hành qua GitHub."
+      },
+      "article_markdown": "# OpenAI Agents SDK 1.0 alpha.3 đưa Codex harness vào Python\n\n- story_id: openai-agents-sdk-v1-codex-alpha3-dec2026\n- update_id: initial\n- Ngày nguồn: 2026-12-02\n- Ngày digest: 2026-12-04\n- Biên tập UTC: 2026-12-04T00:07:47.999Z\n\n## Tổng quan và điểm mới\nCodex trở thành loop mặc định trong namespace openai_agents; Classic vẫn tồn tại, checkpoint có thể tiếp tục trên worker khác. Bản alpha chỉ phát hành qua GitHub.\n\n## Cơ chế kỹ thuật\nBản alpha.3 thay đổi API gốc so với alpha.2: không còn alias agents hay công tắc provider ở root. Engine biên dịch được đóng gói trong wheel; ứng dụng vẫn chịu trách nhiệm tools, kiểm tra quyền, approval và storage. Loop hỗ trợ phản ứng với kết quả tool, nén hội thoại dài và tiếp tục checkpoint trên worker khác.\n\n## Ứng dụng kỹ thuật (phân tích biên tập)\nTách orchestration khỏi business tools có thể giúp xây dựng dịch vụ agent Python với runtime tương tự Codex CLI. Nên kiểm thử migration riêng, giữ phiên cũ trên loop cũ; Classic dùng openai_agents.classic, Realtime có namespace riêng. Codex trả output_text thay vì final_output của Classic.\n\n## Giới hạn và khả dụng\nPre-release, chưa có PyPI; bốn wheel cho Linux x64/ARM64, macOS Apple Silicon và Windows x64, CPython 3.10–3.14. Không có benchmark độc lập hoặc cam kết tương thích checkpoint giữa hai loop.\n\n## Nguồn chính\nhttps://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3\n"
+    },
+    {
+      "record": {
+        "story_id": "claude-code-v2-1-335-dec2026",
+        "update_id": "initial",
+        "title": "Claude Code 2.1.335: MCP connector, harness audit và Interrupt hook",
+        "event_date": "2026-12-03",
+        "category": "github_release",
+        "canonical_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "source_urls": [
+          "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        ],
+        "change_summary": "CLI thêm đăng ký remote MCP thành connector, audit harness cũ và hook phân biệt nguồn ngắt lượt; tăng kiểm soát local MCP trong tổ chức."
+      },
+      "article_markdown": "# Claude Code 2.1.335: MCP connector, harness audit và Interrupt hook\n\n- story_id: claude-code-v2-1-335-dec2026\n- update_id: initial\n- Ngày nguồn: 2026-12-03\n- Ngày digest: 2026-12-04\n- Biên tập UTC: 2026-12-04T00:07:48.004Z\n\n## Tổng quan và điểm mới\nCLI thêm đăng ký remote MCP thành connector, audit harness cũ và hook phân biệt nguồn ngắt lượt; tăng kiểm soát local MCP trong tổ chức.\n\n## Cơ chế kỹ thuật\nLệnh claude mcp add --web đăng ký remote MCP thành connector claude.ai trên gói trả phí. /claude-api harness-audit đề xuất diff cho loop limits, delegation và context management cũ. Interrupt hook phân biệt người dùng, phiên khác và hệ thống. Enterprise Admin Console có thể chặn local MCP trừ allowlist.\n\n## Ứng dụng kỹ thuật (phân tích biên tập)\nĐối với agent dài hạn, hook ngắt lượt có thể dùng để ghi checkpoint hoặc phân loại cancellation; audit diff cần review và regression test trước khi áp dụng. Quản trị viên nên kiểm tra allowlist và quyền connector.\n\n## Giới hạn và khả dụng\nRelease notes là thông tin nhà cung cấp; chưa chạy thử, chưa có benchmark về hiệu năng hay xác minh mọi gói hỗ trợ.\n\n## Nguồn chính\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.335\n"
+    },
+    {
+      "record": {
+        "story_id": "agent-control-as-code-dec2026",
+        "update_id": "initial",
+        "title": "Agent Control as Code: chính sách khai báo xuyên các lớp runtime",
+        "event_date": "2026-12-02",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.03493",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.03493"
+        ],
+        "change_summary": "Preprint đề xuất hợp đồng chính sách gồm hard policies, mandates, tenets và obligations; kiểm chứng bounded states và thử nghiệm preflight có cấu trúc."
+      },
+      "article_markdown": "# Agent Control as Code: chính sách khai báo xuyên các lớp runtime\n\n- story_id: agent-control-as-code-dec2026\n- update_id: initial\n- Ngày nguồn: 2026-12-02\n- Ngày digest: 2026-12-04\n- Biên tập UTC: 2026-12-04T00:07:48.004Z\n\n## Tổng quan và điểm mới\nPreprint đề xuất hợp đồng chính sách gồm hard policies, mandates, tenets và obligations; kiểm chứng bounded states và thử nghiệm preflight có cấu trúc.\n\n## Cơ chế kỹ thuật\nJun He và Deying Yu mô hình hóa bốn nhóm quy tắc H, M, T, O nhằm đồng bộ reasoning, authorization, coordination và execution. Tác giả báo cáo Cedar khớp oracle trên 6.144 trạng thái hữu hạn, TLC kiểm tra 11.114 trạng thái không vi phạm trong mô hình. Trong thử nghiệm LLM từ log lưu lại, preflight có cấu trúc giảm escalation không cần thiết xuống 0/25 so với 19/25 GPT-5.6 và 6/25 claude-fable-5 khi chỉ dùng văn bản.\n\n## Ứng dụng kỹ thuật (phân tích biên tập)\nCó thể thiết kế policy contract dùng chung cho orchestrator và tool gateway, kiểm tra trước khi thực hiện side effect, ghi nghĩa vụ sau hành động và kiểm thử revocation. Không nên giao toàn bộ quyết định quyền cho prompt.\n\n## Giới hạn và khả dụng\nPreprint chưa xác nhận peer review; số liệu do tác giả báo cáo từ abstract, kiểm chứng hữu hạn và replay không chứng minh an toàn tuyệt đối trong production.\n\n## Nguồn chính\nhttps://arxiv.org/abs/2612.03493\n"
+    }
+  ]
+}
