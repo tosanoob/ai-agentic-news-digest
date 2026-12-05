@@ -1,0 +1,51 @@
+{
+  "digest_date": "2026-12-05",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 05/12/2026\n\n- **OpenAI Agents SDK alpha.4: MCP, A2A và Redis checkpoint** (2026-12-04). Codex runtime bổ sung MCP, agents-as-tools, A2A, structured output và Redis checkpoint; custom instructions đổi sang thay thế base prompt. [Phân tích](../articles/openai-agents-sdk-v1-codex-alpha3-dec2026/alpha4-2026-12-04.md) · [Nguồn](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4)\n- **Google ADK 2.16: grounding, tối ưu agent và A2A task isolation** (2026-12-03). Thêm GroundingPlugin thử nghiệm, grid search đa mục tiêu, Markdown skills; thay đổi retry workflow và giới hạn A2A task store. [Phân tích](../articles/google-adk-python-v2-16-dec2026/initial.md) · [Nguồn](https://github.com/google/adk-python/releases/tag/v2.16.0)\n- **Compose: điều phối coding agents để migrate hàng trăm repository** (2026-12-03). Preprint Microsoft mô tả migration contract, gom nhóm thay đổi để review; 285/350 repo vượt kiểm tra ở vòng đầu. [Phân tích](../articles/microsoft-compose-multi-repo-migrations-dec2026/initial.md) · [Nguồn](https://arxiv.org/abs/2612.06202)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài từ web bổ sung. Phạm vi partial. [Log](https://github.com/tosanoob/ai-agentic-news-digest/blob/candidate-log/2026-12-05/latest.json).\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "openai-agents-sdk-v1-codex-alpha3-dec2026",
+        "update_id": "alpha4-2026-12-04",
+        "title": "OpenAI Agents SDK alpha.4: MCP, A2A và Redis checkpoint",
+        "event_date": "2026-12-04",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
+        "source_urls": [
+          "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4"
+        ],
+        "change_summary": "Codex runtime bổ sung MCP, agents-as-tools, A2A, structured output và Redis checkpoint; custom instructions đổi sang thay thế base prompt."
+      },
+      "article_markdown": "# OpenAI Agents SDK alpha.4: MCP, A2A và Redis checkpoint\n\nStory ID: openai-agents-sdk-v1-codex-alpha3-dec2026 · Update ID: alpha4-2026-12-04\n\nNgày nguồn: 2026-12-04 · Digest: 2026-12-05 · UTC: 2026-12-05T00:12:19Z\n\n## Tổng quan\nCodex runtime bổ sung MCP, agents-as-tools, A2A, structured output và Redis checkpoint; custom instructions đổi sang thay thế base prompt.\n\n## Cái mới và cơ chế kỹ thuật\nBản alpha.4 mở rộng runtime Codex đã giới thiệu hôm qua. MCP hỗ trợ cả stdio trong sandbox; A2A client liên hệ endpoint được duyệt và tiếp tục task cần thêm input. JSON Schema kiểm tra output cuối, Redis lưu checkpoint và OpenTelemetry theo dõi stream. Custom instructions mặc định thay thế base prompt; instructions_mode=\"codex\" khôi phục cách nối prompt. API chuyển sang agent.run() và agent.start().\n\n## Ứng dụng và giới hạn\nNên kiểm thử lại prompt, quyền tool, phục hồi phiên và tương thích worker trước khi nâng cấp. Đây là prerelease wheel GitHub, chưa có benchmark độc lập hoặc kiểm thử trực tiếp.\n\n## Nguồn chính\n[Thông tin gốc](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4)\n"
+    },
+    {
+      "record": {
+        "story_id": "google-adk-python-v2-16-dec2026",
+        "update_id": "initial",
+        "title": "Google ADK 2.16: grounding, tối ưu agent và A2A task isolation",
+        "event_date": "2026-12-03",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+        "source_urls": [
+          "https://github.com/google/adk-python/releases/tag/v2.16.0"
+        ],
+        "change_summary": "Thêm GroundingPlugin thử nghiệm, grid search đa mục tiêu, Markdown skills; thay đổi retry workflow và giới hạn A2A task store."
+      },
+      "article_markdown": "# Google ADK 2.16: grounding, tối ưu agent và A2A task isolation\n\nStory ID: google-adk-python-v2-16-dec2026 · Update ID: initial\n\nNgày nguồn: 2026-12-03 · Digest: 2026-12-05 · UTC: 2026-12-05T00:12:19Z\n\n## Tổng quan\nThêm GroundingPlugin thử nghiệm, grid search đa mục tiêu, Markdown skills; thay đổi retry workflow và giới hạn A2A task store.\n\n## Cái mới và cơ chế kỹ thuật\nGroundingPlugin đối chiếu phản hồi với facts theo session hoặc turn. GridSearchAgentOptimizer thử các cấu hình trên cây agent theo nhiều mục tiêu. Workflow retry có thể chạy lại child lỗi mà không hủy sibling đang chạy; retry_config không còn sửa được sau khởi tạo. A2A store mặc định giới hạn 10.000 task, xóa task hoàn tất sau một giờ và phân phạm vi task xác thực theo người tạo. Remote sandbox kiểm tra đường dẫn thoát workspace.\n\n## Ứng dụng và giới hạn\nCó thể dùng optimizer để đo trade-off chi phí và chất lượng; grounding không phải bảo đảm tuyệt đối về tính đúng. Cần cấu hình store riêng nếu cần retention dài. Chỉ xác minh release notes, chưa chạy thử.\n\n## Nguồn chính\n[Thông tin gốc](https://github.com/google/adk-python/releases/tag/v2.16.0)\n"
+    },
+    {
+      "record": {
+        "story_id": "microsoft-compose-multi-repo-migrations-dec2026",
+        "update_id": "initial",
+        "title": "Compose: điều phối coding agents để migrate hàng trăm repository",
+        "event_date": "2026-12-03",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.06202",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.06202"
+        ],
+        "change_summary": "Preprint Microsoft mô tả migration contract, gom nhóm thay đổi để review; 285/350 repo vượt kiểm tra ở vòng đầu."
+      },
+      "article_markdown": "# Compose: điều phối coding agents để migrate hàng trăm repository\n\nStory ID: microsoft-compose-multi-repo-migrations-dec2026 · Update ID: initial\n\nNgày nguồn: 2026-12-03 · Digest: 2026-12-05 · UTC: 2026-12-05T00:12:19Z\n\n## Tổng quan\nPreprint Microsoft mô tả migration contract, gom nhóm thay đổi để review; 285/350 repo vượt kiểm tra ở vòng đầu.\n\n## Cái mới và cơ chế kỹ thuật\nCompose chuyển yêu cầu thành hợp đồng migration, giao agent sửa theo ngữ cảnh từng repo, thu thập bằng chứng validation và gom các edit tương tự để review. Phản hồi được đưa vào vòng tiếp theo khi người dùng cho phép. Trong 10 migration mã nguồn mở, 6 đạt yêu cầu ngay vòng đầu; 4 còn lại hoàn tất sau feedback. Với migration SDK nội bộ Microsoft, 285/350 repo vượt build và corpus regression ở vòng đầu, hai vòng nữa hoàn tất; 4.036 edit occurrences được gom thành 11 nhóm.\n\n## Ứng dụng và giới hạn\nMô hình review theo nhóm có thể giảm công việc lặp lại, nhưng cần kiểm soát quyền ghi, CI và rollback riêng từng repo. Đây là preprint, số liệu do tác giả báo cáo; chỉ xác minh abstract, chưa có tái lập độc lập hoặc xác nhận khả dụng công khai.\n\n## Nguồn chính\n[Thông tin gốc](https://arxiv.org/abs/2612.06202)\n"
+    }
+  ]
+}
