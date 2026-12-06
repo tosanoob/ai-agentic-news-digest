@@ -1,0 +1,51 @@
+{
+  "digest_date": "2026-12-06",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 06/12/2026\n\n- **COS: điều phối multi-agent bằng script có thể sửa đổi** (2026-12-02). COS biểu diễn luồng cộng tác bằng mã thực thi, sửa orchestration dựa trên trace và giữ facts đã rà soát. [Phân tích](../articles/code-as-orchestration-cos-dec2026/initial.md) · [Nguồn](https://arxiv.org/abs/2612.03504)\n- **Continual Orchestration Bench: memory trước thay đổi chính sách** (2026-12-01). Benchmark kiểm tra tái sử dụng kinh nghiệm khi quy tắc doanh nghiệp thay đổi mà tools giữ nguyên. [Phân tích](../articles/continual-orchestration-bench-dec2026/initial.md) · [Nguồn](https://arxiv.org/abs/2612.00604)\n- **Backfill: kiểm toán SkillsBench và độ tin cậy của skill lift** (2026-11-25). Bổ sung vào archive nghiên cứu đã báo cáo trước đây nhưng chưa có ledger; dùng bản v2 ngày 28/11. [Phân tích](../articles/skillsbench-source-audit-nov2026/initial.md) · [Nguồn](https://arxiv.org/abs/2611.33943)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 2 bài nghiên cứu bổ sung và 1 backfill. Research partial.\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "code-as-orchestration-cos-dec2026",
+        "update_id": "initial",
+        "title": "COS: điều phối multi-agent bằng script có thể sửa đổi",
+        "event_date": "2026-12-02",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.03504",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.03504"
+        ],
+        "change_summary": "COS biểu diễn luồng cộng tác bằng mã thực thi, sửa orchestration dựa trên trace và giữ facts đã rà soát."
+      },
+      "article_markdown": "# COS: điều phối multi-agent bằng script có thể sửa đổi\n\nstory_id: code-as-orchestration-cos-dec2026\n\nupdate_id: initial\n\nNgày nguồn: 2026-12-02; ngày digest: 2026-12-06; thời điểm biên tập UTC: 2026-12-06T00:38:30Z.\n\n## Phân tích\n\nThay vì graph cố định hoặc delegation khó kiểm tra, COS sinh script mô tả lời gọi agent, điều kiện và trao đổi dữ liệu. Khi bằng chứng chưa đủ, hệ thống phân tích trace và sinh lại script; kho facts giữ kết quả đã rà soát. Tác giả so sánh cùng base model trên bốn benchmark với ReAct, Frontier Agent và DeepSeek Harness. BrowseComp đạt 89,65%, FrontierScience-Research đạt 53,33%, hơn baseline mạnh nhất tương ứng 2,37 và 21,67 điểm phần trăm. Đây là kết quả tác giả, chưa tái lập độc lập; chỉ xác minh abstract, chưa kiểm tra chi phí hoặc toàn bộ cấu hình. Trong production, nên giới hạn quyền script, kiểm tra schema và lưu phiên bản orchestration trước khi chạy.\n\n## Nguồn chính\n\nhttps://arxiv.org/abs/2612.03504\n"
+    },
+    {
+      "record": {
+        "story_id": "continual-orchestration-bench-dec2026",
+        "update_id": "initial",
+        "title": "Continual Orchestration Bench: memory trước thay đổi chính sách",
+        "event_date": "2026-12-01",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.00604",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.00604"
+        ],
+        "change_summary": "Benchmark kiểm tra tái sử dụng kinh nghiệm khi quy tắc doanh nghiệp thay đổi mà tools giữ nguyên."
+      },
+      "article_markdown": "# Continual Orchestration Bench: memory trước thay đổi chính sách\n\nstory_id: continual-orchestration-bench-dec2026\n\nupdate_id: initial\n\nNgày nguồn: 2026-12-01; ngày digest: 2026-12-06; thời điểm biên tập UTC: 2026-12-06T00:38:30Z.\n\n## Phân tích\n\nBenchmark mở rộng AutomationBench thành 128 yêu cầu thuộc tám nhóm workflow, 226 tools và 18 dịch vụ mô phỏng. Các episode có trạng thái mới; giữa chuỗi, chính sách đổi mà không báo trước. Chấm theo trạng thái cuối và hiệu quả gọi tool. Các phương pháp memory thu hẹp tối đa 30% khoảng cách từ baseline không memory tới reward tối đa; đối chứng được cấp kinh nghiệm phù hợp thu hẹp hơn một nửa nhưng vẫn không phục hồi mức reward trước thay đổi trong số episode khảo sát. Đây không phải tỷ lệ task success. Ứng dụng: lưu workflow pattern riêng khỏi policy hiện hành, kiểm tra phiên bản chính sách trước hành động và vô hiệu hóa memory lỗi thời. Giới hạn: môi trường mô phỏng, kết quả do tác giả báo cáo, chưa xác nhận peer review hoặc tái lập.\n\n## Nguồn chính\n\nhttps://arxiv.org/abs/2612.00604\n"
+    },
+    {
+      "record": {
+        "story_id": "skillsbench-source-audit-nov2026",
+        "update_id": "initial",
+        "title": "Backfill: kiểm toán SkillsBench và độ tin cậy của skill lift",
+        "event_date": "2026-11-25",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2611.33943",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.33943"
+        ],
+        "change_summary": "Bổ sung vào archive nghiên cứu đã báo cáo trước đây nhưng chưa có ledger; dùng bản v2 ngày 28/11."
+      },
+      "article_markdown": "# Backfill: kiểm toán SkillsBench và độ tin cậy của skill lift\n\nstory_id: skillsbench-source-audit-nov2026\n\nupdate_id: initial\n\nNgày nguồn: 2026-11-25; ngày digest: 2026-12-06; thời điểm biên tập UTC: 2026-12-06T00:38:30Z.\n\n## Phân tích\n\nBản v2 phân tích 8.769 trials và 1.531 ô configuration-task. Loại các vấn đề đo lường được xác định làm mean lift giảm từ 17,6 xuống 15,3 điểm phần trăm. Có 30/83 task cải thiện có ý nghĩa ở FDR 10%; không phát hiện task giảm có ý nghĩa, nhưng điều đó không loại trừ tác động âm. Skill gating không cải thiện có ý nghĩa trên held-out trials. Nên cố định harness, kiểm soát built-in skills, tăng số lần chạy và dùng grader độc lập. Đây là preprint đã gửi IEEE, chưa xác nhận chấp nhận. Không phải tin mới hôm nay; bổ sung archive lần đầu, không tạo update giả.\n\n## Nguồn chính\n\nhttps://arxiv.org/abs/2611.33943\n"
+    }
+  ]
+}
