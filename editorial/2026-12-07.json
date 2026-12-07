@@ -1,0 +1,52 @@
+{
+  "digest_date": "2026-12-07",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 07/12/2026\n\n- **AWS IAM: định danh agent bằng SPIFFE và attestation** (2026-12-01). Preview ngày 01/12, blog kỹ thuật 04/12: STS xác minh workload trước khi cấp identity và credentials ngắn hạn. [Phân tích](../articles/aws-iam-agent-workload-identity-dec2026/initial.md) · [Nguồn](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/)\n- **LangChain Core 1.9.1: tracer phân biệt hủy và gián đoạn** (2026-12-04). Release bổ sung trạng thái cancelled/interrupted rõ ràng từ tracer và sửa so sánh target ID của RemoveMessage. [Phân tích](../articles/langchain-core-1-9-1-dec2026/initial.md) · [Nguồn](https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.1)\n- **Backfill: MeterRouter điều phối multi-agent theo ngân sách** (2026-11-25). Preprint tối ưu đồng thời topology và model assignment theo ngân sách từng query; tác giả báo chi phí thấp hơn 82% so với router MAS mạnh nhất ở mức chính xác tương đương. [Phân tích](../articles/meterrouter-budget-aware-multi-agent-nov2026/initial.md) · [Nguồn](https://arxiv.org/abs/2611.34327)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài từ web bổ sung, gồm 1 backfill. Research partial.\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "aws-iam-agent-workload-identity-dec2026",
+        "update_id": "initial",
+        "title": "AWS IAM: định danh agent bằng SPIFFE và attestation",
+        "event_date": "2026-12-01",
+        "category": "security",
+        "canonical_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+        "source_urls": [
+          "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+          "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"
+        ],
+        "change_summary": "Preview ngày 01/12, blog kỹ thuật 04/12: STS xác minh workload trước khi cấp identity và credentials ngắn hạn."
+      },
+      "article_markdown": "# AWS IAM: định danh agent bằng SPIFFE và attestation\n\nStory ID: aws-iam-agent-workload-identity-dec2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-12-01\n\nNgày digest: 2026-12-07; UTC timestamp lượt biên tập: 2026-12-07T00:39:55Z\n\n## Cái mới\nPreview ngày 01/12, blog kỹ thuật 04/12: STS xác minh workload trước khi cấp identity và credentials ngắn hạn.\n\n## Cơ chế kỹ thuật\nAWS tách danh tính workload khỏi quyền IAM role. STS đối chiếu thuộc tính do nền tảng cung cấp với template; danh tính xuất hiện trong session và CloudTrail. JWT hoặc chứng chỉ X.509 theo SPIFFE hỗ trợ xác thực dịch vụ ngoài AWS.\n\n## Ứng dụng\nVới agent SecOps, có thể phân biệt worker điều tra và worker thực thi dù dùng chung role. Áp dụng least privilege và kiểm tra quyền từng tool call.\n\n## Giới hạn\nPreview trên EKS, AgentCore Runtime và Gateway; danh tính không tự chứng minh hành động đúng ý người dùng. Chưa kiểm thử độc lập.\n\n## Nguồn gốc\n- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/\n- https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/\n"
+    },
+    {
+      "record": {
+        "story_id": "langchain-core-1-9-1-dec2026",
+        "update_id": "initial",
+        "title": "LangChain Core 1.9.1: tracer phân biệt hủy và gián đoạn",
+        "event_date": "2026-12-04",
+        "category": "github_release",
+        "canonical_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.1",
+        "source_urls": [
+          "https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.1"
+        ],
+        "change_summary": "Release bổ sung trạng thái cancelled/interrupted rõ ràng từ tracer và sửa so sánh target ID của RemoveMessage."
+      },
+      "article_markdown": "# LangChain Core 1.9.1: tracer phân biệt hủy và gián đoạn\n\nStory ID: langchain-core-1-9-1-dec2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-12-04\n\nNgày digest: 2026-12-07; UTC timestamp lượt biên tập: 2026-12-07T00:39:55Z\n\n## Cái mới\nRelease bổ sung trạng thái cancelled/interrupted rõ ràng từ tracer và sửa so sánh target ID của RemoveMessage.\n\n## Cơ chế kỹ thuật\nTracer báo trạng thái kết thúc do hủy hoặc gián đoạn thay vì chỉ dựa vào trạng thái chung. Release cũng sửa phép so sánh ID đích khi xóa message.\n\n## Ứng dụng\nPhân loại run bị người dùng hủy khỏi lỗi hệ thống trong dashboard; kiểm thử cancellation và message deletion khi nâng cấp.\n\n## Giới hạn\nRelease notes không chứng minh durable resume hay rollback; chưa kiểm thử tích hợp hoặc tương thích backend tracing.\n\n## Nguồn gốc\n- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.1\n"
+    },
+    {
+      "record": {
+        "story_id": "meterrouter-budget-aware-multi-agent-nov2026",
+        "update_id": "initial",
+        "title": "Backfill: MeterRouter điều phối multi-agent theo ngân sách",
+        "event_date": "2026-11-25",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2611.34327",
+        "source_urls": [
+          "https://arxiv.org/abs/2611.34327"
+        ],
+        "change_summary": "Preprint tối ưu đồng thời topology và model assignment theo ngân sách từng query; tác giả báo chi phí thấp hơn 82% so với router MAS mạnh nhất ở mức chính xác tương đương."
+      },
+      "article_markdown": "# Backfill: MeterRouter điều phối multi-agent theo ngân sách\n\nStory ID: meterrouter-budget-aware-multi-agent-nov2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-11-25\n\nNgày digest: 2026-12-07; UTC timestamp lượt biên tập: 2026-12-07T00:39:55Z\n\n## Cái mới\nPreprint tối ưu đồng thời topology và model assignment theo ngân sách từng query; tác giả báo chi phí thấp hơn 82% so với router MAS mạnh nhất ở mức chính xác tương đương.\n\n## Cơ chế kỹ thuật\nRouter xây graph từng bước, chọn role, model, cạnh vào hoặc dừng theo ngân sách còn lại. Huấn luyện imitation từ graph thành công rồi GRPO với reward tính độ đúng, chi phí và vượt ngân sách.\n\n## Ứng dụng\nDùng ngân sách theo request để quyết định có gọi verifier hoặc model mạnh hơn hay không; đo quality/cost theo từng workload.\n\n## Giới hạn\nPreprint, năm benchmark và pool ba tầng model; 82% là kết quả so sánh của tác giả, không bảo đảm cho production. Cần hard cap bên ngoài vì router vẫn có thể vượt ngân sách. Đây là backfill, không phải breaking news.\n\n## Nguồn gốc\n- https://arxiv.org/abs/2611.34327\n"
+    }
+  ]
+}
