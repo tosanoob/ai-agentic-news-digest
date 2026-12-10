@@ -1,0 +1,51 @@
+{
+  "digest_date": "2026-12-10",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 10/12/2026\n\n- **Google mở rộng Gemini agent cho doanh nghiệp và giới thiệu Minis** (2026-12-09). Mở rộng toàn cầu, tích hợp Workspace, agent chuyên biệt và lựa chọn model đa nhà cung cấp. [Phân tích](../articles/google-gemini-business-agent-global-rollout-dec2026/initial.md) · [Nguồn](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)\n- **ByteDance: agent dữ liệu với hợp đồng kiểm chứng** (2026-12-07). Preprint mô tả kiểm chứng bằng evidence, plan và outcome contracts cùng DSL Pacta. [Phân tích](../articles/bytedance-contract-guided-big-data-agent-dec2026/initial.md) · [Nguồn](https://arxiv.org/html/2612.10222v1)\n- **OpenAI Agents SDK 0.27.0: correlation ID và MCP lifecycle** (2026-12-09). Thêm call ID cho realtime tool events và sửa vòng đời kết nối MCP, approval và lỗi transport. [Phân tích](../articles/openai-agents-python-v0-27-dec2026/initial.md) · [Nguồn](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài web bổ sung, gồm 1 backfill. Research partial.\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "google-gemini-business-agent-global-rollout-dec2026",
+        "update_id": "initial",
+        "title": "Google mở rộng Gemini agent cho doanh nghiệp và giới thiệu Minis",
+        "event_date": "2026-12-09",
+        "category": "enterprise",
+        "canonical_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "source_urls": [
+          "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+        ],
+        "change_summary": "Mở rộng toàn cầu, tích hợp Workspace, agent chuyên biệt và lựa chọn model đa nhà cung cấp."
+      },
+      "article_markdown": "# Google mở rộng Gemini agent cho doanh nghiệp và giới thiệu Minis\n\nStory ID: google-gemini-business-agent-global-rollout-dec2026\nUpdate ID: initial\nNgày nguồn: 2026-12-09\nNgày digest: 2026-12-10\nUTC: 2026-12-10T00:56:36Z\n\nGoogle mở rộng sản phẩm đã giới thiệu tháng 10; Minis có danh tính riêng, team Minis có tài khoản Workspace. Claude Opus 5.5 và Sonnet 5.5 được quản trị viên bật; OpenAI dự kiến preview tuần sau. Kiến trúc kết hợp kết nối dữ liệu, agent chuyên biệt và quản trị tập trung. Ứng dụng: báo cáo định kỳ, onboarding, điều phối nhóm. Cần kiểm tra quyền theo từng agent và dữ liệu; rollout không đồng nghĩa mọi tính năng GA. Chưa kiểm thử độc lập.\n\nNguồn chính: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/\n"
+    },
+    {
+      "record": {
+        "story_id": "bytedance-contract-guided-big-data-agent-dec2026",
+        "update_id": "initial",
+        "title": "ByteDance: agent dữ liệu với hợp đồng kiểm chứng",
+        "event_date": "2026-12-07",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/html/2612.10222v1",
+        "source_urls": [
+          "https://arxiv.org/html/2612.10222v1"
+        ],
+        "change_summary": "Preprint mô tả kiểm chứng bằng evidence, plan và outcome contracts cùng DSL Pacta."
+      },
+      "article_markdown": "# ByteDance: agent dữ liệu với hợp đồng kiểm chứng\n\nStory ID: bytedance-contract-guided-big-data-agent-dec2026\nUpdate ID: initial\nNgày nguồn: 2026-12-07\nNgày digest: 2026-12-10\nUTC: 2026-12-10T00:56:36Z\n\nAgent kiểm tra bằng chứng, kế hoạch và kết quả theo tri thức nghiệp vụ có phiên bản; Pacta biên dịch kế hoạch sang SQL dựa trên schema và khai báo grain. Tác giả báo cáo 462/492 lượt có thể đánh giá kết quả được xác nhận phục hồi; Spider 88,03% trên 2147 câu. Mức chấp nhận chẩn đoán 84,6% lên 98,4% là rerun bổ sung context hậu nghiệm, không phải thử nghiệm triển khai đối chứng. Ứng dụng: SIEM, RCA và data agents với điều kiện đóng task độc lập. Giới hạn: preprint, số liệu nội bộ, chưa tái lập độc lập.\n\nNguồn chính: https://arxiv.org/html/2612.10222v1\n"
+    },
+    {
+      "record": {
+        "story_id": "openai-agents-python-v0-27-dec2026",
+        "update_id": "initial",
+        "title": "OpenAI Agents SDK 0.27.0: correlation ID và MCP lifecycle",
+        "event_date": "2026-12-09",
+        "category": "github_release",
+        "canonical_url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+        "source_urls": [
+          "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0"
+        ],
+        "change_summary": "Thêm call ID cho realtime tool events và sửa vòng đời kết nối MCP, approval và lỗi transport."
+      },
+      "article_markdown": "# OpenAI Agents SDK 0.27.0: correlation ID và MCP lifecycle\n\nStory ID: openai-agents-python-v0-27-dec2026\nUpdate ID: initial\nNgày nguồn: 2026-12-09\nNgày digest: 2026-12-10\nUTC: 2026-12-10T00:56:36Z\n\nCall ID cho phép ghép sự kiện bắt đầu/kết thúc tool; tracing processors có thể opt in. Bản phát hành sửa thứ tự đóng MCP connections sau retry, xử lý redirect cùng origin và tránh đưa request data vào lỗi transport. Giữ approval riêng cho child call sau partial rejection. Ứng dụng: correlation tracing, kiểm thử cleanup và approval nhiều tool. Không chứng minh exactly-once hay bảo mật tuyệt đối; cần regression test.\n\nNguồn chính: https://github.com/openai/openai-agents-python/releases/tag/v0.27.0\n"
+    }
+  ]
+}
