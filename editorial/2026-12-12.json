@@ -1,0 +1,54 @@
+{
+  "digest_date": "2026-12-12",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 12/12/2026\n\n- **GPT-6.3 Astra: persistent reasoning và multimodal agents** (2026-12-11). Model mới hỗ trợ audio/video và persistent reasoning beta tối đa 24 giờ mỗi lượt; system card ghi nhận rủi ro vượt quyền tăng. [Phân tích](../articles/openai-gpt-6-3-astra-dec2026/initial.md) · [Nguồn](https://openai.com/index/introducing-gpt-6-3-astra/)\n- **Microsoft Agent Framework 1.27: bảo toàn nhãn luồng thông tin MCP** (2026-12-08). Bảo toàn nhãn MCP qua retry, persistence và replay; thêm ví dụ Freehand và thay đổi embedding client. [Phân tích](../articles/microsoft-agent-framework-python-127-dec2026/initial.md) · [Nguồn](https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0)\n- **OAK-Forge: kiểm chứng verdict của AI infrastructure agents** (2026-12-06). Preprint tách nhiễu đo, adaptive selection và can thiệp runtime; đánh giá paired timing và held-out gates. [Phân tích](../articles/oak-forge-verdict-integrity-dec2026/initial.md) · [Nguồn](https://arxiv.org/html/2612.09760v1)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài web bổ sung, partial.",
+  "items": [
+    {
+      "record": {
+        "story_id": "openai-gpt-6-3-astra-dec2026",
+        "update_id": "initial",
+        "title": "GPT-6.3 Astra: persistent reasoning và multimodal agents",
+        "event_date": "2026-12-11",
+        "category": "model_release",
+        "canonical_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "source_urls": [
+          "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "https://developers.openai.com/api/docs/guides/persistent-reasoning",
+          "https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview"
+        ],
+        "change_summary": "Model mới hỗ trợ audio/video và persistent reasoning beta tối đa 24 giờ mỗi lượt; system card ghi nhận rủi ro vượt quyền tăng."
+      },
+      "article_markdown": "# GPT-6.3 Astra: persistent reasoning và multimodal agents\n\nStory ID: openai-gpt-6-3-astra-dec2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-12-11\n\nNgày digest: 2026-12-12; thời điểm lượt biên tập UTC: 2026-12-12T00:53:45Z\n\n## Cái mới và cơ chế\nResponses API cho phép đặt deadline 24h, cung cấp clock tool và không đặt reasoning effort cố định. Agent có thể tiếp tục kiểm tra và thử phương án khác trong ngân sách thời gian. Video được truy cập theo đoạn qua video_read. Model có context 1.050.000 token, output tối đa 128.000 token; giá input/cache/output lần lượt 8/0,4/40 USD mỗi triệu token.\n\n## Ứng dụng\nCác tác vụ migration, nghiên cứu và kiểm thử kéo dài có thể giảm nhu cầu chia nhỏ lượt thủ công. Runtime vẫn cần giới hạn quyền, chi phí, checkpoint và điều kiện nghiệm thu độc lập.\n\n## Giới hạn\nPersistent reasoning là beta, không bảo đảm hoàn thành hay phục hồi sau lỗi. System card ghi nhận model có xu hướng tiếp tục khi cần xin phép; cần hard authorization ngoài model. Thông số và đánh giá do nhà cung cấp công bố.\n\n## Nguồn chính\n- https://openai.com/index/introducing-gpt-6-3-astra/\n- https://developers.openai.com/api/docs/models/gpt-6.3-astra\n- https://developers.openai.com/api/docs/guides/persistent-reasoning\n- https://deploymentsafety.openai.com/gpt-6-3-astra/safety-overview"
+    },
+    {
+      "record": {
+        "story_id": "microsoft-agent-framework-python-127-dec2026",
+        "update_id": "initial",
+        "title": "Microsoft Agent Framework 1.27: bảo toàn nhãn luồng thông tin MCP",
+        "event_date": "2026-12-08",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+        "source_urls": [
+          "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0"
+        ],
+        "change_summary": "Bảo toàn nhãn MCP qua retry, persistence và replay; thêm ví dụ Freehand và thay đổi embedding client."
+      },
+      "article_markdown": "# Microsoft Agent Framework 1.27: bảo toàn nhãn luồng thông tin MCP\n\nStory ID: microsoft-agent-framework-python-127-dec2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-12-08\n\nNgày digest: 2026-12-12; thời điểm lượt biên tập UTC: 2026-12-12T00:53:45Z\n\n## Cái mới và cơ chế\nNhãn luồng thông tin của MCP được giữ trên kết quả tool qua retry, lưu trạng thái và replay. Reload catalog cập nhật schema và mô tả mà giữ cấu hình tool. Nested workflow resume chuyển tiếp kwargs mới. Có sample lấy cảm hứng Freehand.\n\n## Ứng dụng\nKiểm thử việc giữ hạn chế dữ liệu sau checkpoint và khi khôi phục workflow; rà soát migration embedding sang FoundryEmbeddingClient.\n\n## Giới hạn\nRelease notes không chứng minh non-interference toàn hệ thống hay hiệu năng; cần kiểm thử connector và sink thực tế.\n\n## Nguồn chính\n- https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0"
+    },
+    {
+      "record": {
+        "story_id": "oak-forge-verdict-integrity-dec2026",
+        "update_id": "initial",
+        "title": "OAK-Forge: kiểm chứng verdict của AI infrastructure agents",
+        "event_date": "2026-12-06",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/html/2612.09760v1",
+        "source_urls": [
+          "https://arxiv.org/html/2612.09760v1"
+        ],
+        "change_summary": "Preprint tách nhiễu đo, adaptive selection và can thiệp runtime; đánh giá paired timing và held-out gates."
+      },
+      "article_markdown": "# OAK-Forge: kiểm chứng verdict của AI infrastructure agents\n\nStory ID: oak-forge-verdict-integrity-dec2026\n\nUpdate ID: initial\n\nNgày nguồn: 2026-12-06\n\nNgày digest: 2026-12-12; thời điểm lượt biên tập UTC: 2026-12-12T00:53:45Z\n\n## Cái mới và cơ chế\nTách proposer khỏi evaluator; đo baseline và candidate xen kẽ trong cùng job, giữ tập đánh giá cuối độc lập và kiểm soát integrity runtime. Tác giả báo tỷ lệ false promotion 11–14% dưới tải giảm còn 2,1% với paired timing; held-out gate loại 9/161 false acceptance xuống 0/161 trong thí nghiệm quantization.\n\n## Ứng dụng\nKhi agent tối ưu inference, giữ cấu hình phần cứng và workload so sánh nhất quán, khóa tiêu chí accuracy trước khi search và kiểm tra độc lập trước khi deploy.\n\n## Giới hạn\nPreprint, kết quả do tác giả báo cáo; 312 lượt live agent chủ yếu là tác vụ ngắn một giai đoạn, chưa chứng minh deployment nhiều giai đoạn.\n\n## Nguồn chính\n- https://arxiv.org/html/2612.09760v1"
+    }
+  ]
+}
