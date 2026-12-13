@@ -1,0 +1,51 @@
+{
+  "digest_date": "2026-12-13",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 13/12/2026\n\n- **StackEvolve: coding agents tối ưu toàn bộ AI stack với kiểm chứng độc lập** (2026-12-10). Coding agents phối hợp qua worktree riêng, kiểm chứng benchmark ghép cặp và rollback; tác giả báo tăng tốc 2,32 lần whole-step trên verl. [Phân tích](../articles/stackevolve-ai-system-optimization-dec2026/initial.md) · [Nguồn](https://arxiv.org/abs/2612.16914)\n- **Google ADK JS 2.6.0: A2A authentication, resume và parallel tools** (2026-12-10). Material update: A2A thêm timeout, trạng thái auth-required, credential manager; tool calls song song và replay khi resume. [Phân tích](../articles/google-adk-js-v2-4-0-oct2026/v2-6-0-2026-12-10.md) · [Nguồn](https://github.com/google/adk-js/releases/tag/adk-v2.6.0)\n- **Codex ACP 2.14: session cursor, quota và background work** (2026-12-11). Adapter ACP bổ sung cursor cuối session, quota cấp kết nối, tìm transcript và báo background work. [Phân tích](../articles/codex-acp-v2-14-dec2026/initial.md) · [Nguồn](https://github.com/agentclientprotocol/codex-acp/releases/tag/v2.14.0)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài web bổ sung, partial.\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "stackevolve-ai-system-optimization-dec2026",
+        "update_id": "initial",
+        "title": "StackEvolve: coding agents tối ưu toàn bộ AI stack với kiểm chứng độc lập",
+        "event_date": "2026-12-10",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.16914",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.16914"
+        ],
+        "change_summary": "Coding agents phối hợp qua worktree riêng, kiểm chứng benchmark ghép cặp và rollback; tác giả báo tăng tốc 2,32 lần whole-step trên verl."
+      },
+      "article_markdown": "# StackEvolve: coding agents tối ưu toàn bộ AI stack với kiểm chứng độc lập\n\nStory ID: stackevolve-ai-system-optimization-dec2026 · Update ID: initial\n\nNgày nguồn: 2026-12-10 · Digest: 2026-12-13 · Mốc biên tập UTC: 2026-12-13T00:22:44Z\n\n## Cái mới\nCoding agents phối hợp qua worktree riêng, kiểm chứng benchmark ghép cặp và rollback; tác giả báo tăng tốc 2,32 lần whole-step trên verl.\n\n## Cơ chế, ứng dụng và giới hạn\nCác agent làm việc bất đồng bộ trên worktree riêng, giữ quyền sửa theo phạm vi file và dùng profiling để chọn thử nghiệm. Bộ nghiệm thu cố định gồm kiểm tra tĩnh, đo AB/BA xen kẽ trên cùng node, review dựa trên bằng chứng và rollback toàn bước. Tác giả thử trên ba stack 8 GPU: verl, Slime và vLLM; báo cáo verl tăng tốc whole-step 2,32 lần, chuẩn hóa token 2,18 lần. Ứng dụng: tối ưu serving hoặc training bằng agent nhưng giữ evaluator ngoài quyền sửa của agent. Đây là preprint, chưa tái lập độc lập; không suy rộng tốc độ sang GPU hoặc workload khác.\n\nNguồn chính: https://arxiv.org/abs/2612.16914\n"
+    },
+    {
+      "record": {
+        "story_id": "google-adk-js-v2-4-0-oct2026",
+        "update_id": "v2-6-0-2026-12-10",
+        "title": "Google ADK JS 2.6.0: A2A authentication, resume và parallel tools",
+        "event_date": "2026-12-10",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/google/adk-js/releases/tag/adk-v2.6.0",
+        "source_urls": [
+          "https://github.com/google/adk-js/releases/tag/adk-v2.6.0"
+        ],
+        "change_summary": "Material update: A2A thêm timeout, trạng thái auth-required, credential manager; tool calls song song và replay khi resume."
+      },
+      "article_markdown": "# Google ADK JS 2.6.0: A2A authentication, resume và parallel tools\n\nStory ID: google-adk-js-v2-4-0-oct2026 · Update ID: v2-6-0-2026-12-10\n\nNgày nguồn: 2026-12-10 · Digest: 2026-12-13 · Mốc biên tập UTC: 2026-12-13T00:22:44Z\n\n## Cái mới\nMaterial update: A2A thêm timeout, trạng thái auth-required, credential manager; tool calls song song và replay khi resume.\n\n## Cơ chế, ứng dụng và giới hạn\nBản JS bổ sung timeout cho remote A2A, xây dựng agent card, trạng thái yêu cầu xác thực, quản lý credential và converter tùy chỉnh. Runtime chạy tool calls song song, giữ cập nhật state mới nhất, replay function calls cuối khi resume và compact event theo cửa sổ trượt. Ứng dụng: agent TypeScript phân tán cần xử lý timeout, xác thực và phục hồi phiên. Nên kiểm thử xung đột state và idempotency của tool có side effect; release notes không bảo đảm exactly-once hay cung cấp benchmark.\n\nNguồn chính: https://github.com/google/adk-js/releases/tag/adk-v2.6.0\n"
+    },
+    {
+      "record": {
+        "story_id": "codex-acp-v2-14-dec2026",
+        "update_id": "initial",
+        "title": "Codex ACP 2.14: session cursor, quota và background work",
+        "event_date": "2026-12-11",
+        "category": "protocol",
+        "canonical_url": "https://github.com/agentclientprotocol/codex-acp/releases/tag/v2.14.0",
+        "source_urls": [
+          "https://github.com/agentclientprotocol/codex-acp/releases/tag/v2.14.0"
+        ],
+        "change_summary": "Adapter ACP bổ sung cursor cuối session, quota cấp kết nối, tìm transcript và báo background work."
+      },
+      "article_markdown": "# Codex ACP 2.14: session cursor, quota và background work\n\nStory ID: codex-acp-v2-14-dec2026 · Update ID: initial\n\nNgày nguồn: 2026-12-11 · Digest: 2026-12-13 · Mốc biên tập UTC: 2026-12-13T00:22:44Z\n\n## Cái mới\nAdapter ACP bổ sung cursor cuối session, quota cấp kết nối, tìm transcript và báo background work.\n\n## Cơ chế, ứng dụng và giới hạn\nAdapter công bố cursor cuối phiên, danh sách model, quota tài khoản cấp kết nối và transcript phục vụ tìm kiếm. Bản sửa giữ snapshot transcript ổn định khi đọc chậm, báo công việc nền trong lượt đang chạy và tôn trọng yêu cầu approval được quản lý. Ứng dụng: IDE hoặc custom client có thể đồng bộ lịch sử, hiển thị trạng thái và quản lý quota tốt hơn. Hỗ trợ Ultrafast ở adapter không có nghĩa mọi model đều hỗ trợ chế độ đó. Release notes không chứng minh hiệu năng hay bảo mật toàn hệ thống.\n\nNguồn chính: https://github.com/agentclientprotocol/codex-acp/releases/tag/v2.14.0\n"
+    }
+  ]
+}
