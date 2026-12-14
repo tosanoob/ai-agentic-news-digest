@@ -1,0 +1,52 @@
+{
+  "digest_date": "2026-12-14",
+  "digest_markdown": "# AI Agentic Deep Research Digest · 14/12/2026\n\n- **SearchEvo: tự cải tiến search harness mà không đổi trọng số** (2026-12-09). Preprint phân tách lớp đánh giá bất biến và lớp thực thi có thể tiến hóa; tác giả báo tăng tối đa 10,1 điểm DRACO và giảm chi phí tối đa 57%. [Phân tích](../articles/searchevo-harness-rsi-dec2026/initial.md)\n- **Microsoft cảnh báo tấn công agentic ARTEX: vá lỗi chưa đủ** (2026-12-11). Microsoft báo quan sát khai thác thực tế ASP.NET và IIS, nhấn mạnh kiểm tra compromise và thay khóa bị lộ sau khi vá. [Phân tích](../articles/artex-aspnet-iis-agentic-attacks-dec2026/initial.md)\n- **LangBot 4.12.2: tiến độ tool calls và trao đổi file với coding agents** (2026-12-12). Release bổ sung hiển thị tiến độ tool/retrieval, trao đổi file giữa Runners và coding agents, webhook tương thích Feishu. [Phân tích](../articles/langbot-v4-12-2-dec2026/initial.md)\n\nCoverage: collector pointer HTTP 404; nguồn/raw/shortlist N/A; 3 bài web bổ sung, partial.\n",
+  "items": [
+    {
+      "record": {
+        "story_id": "searchevo-harness-rsi-dec2026",
+        "update_id": "initial",
+        "title": "SearchEvo: tự cải tiến search harness mà không đổi trọng số",
+        "event_date": "2026-12-09",
+        "category": "paper",
+        "canonical_url": "https://arxiv.org/abs/2612.15230",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.15230"
+        ],
+        "change_summary": "Preprint phân tách lớp đánh giá bất biến và lớp thực thi có thể tiến hóa; tác giả báo tăng tối đa 10,1 điểm DRACO và giảm chi phí tối đa 57%."
+      },
+      "article_markdown": "# SearchEvo: tự cải tiến search harness mà không đổi trọng số\n\n- Story ID: searchevo-harness-rsi-dec2026\n- Update ID: initial\n- Ngày nguồn: 2026-12-09\n- Ngày digest: 2026-12-14\n- UTC biên tập (mốc lượt chạy): 2026-12-14T00:42:06Z\n\n## Cái mới\n\nPreprint phân tách lớp đánh giá bất biến và lớp thực thi có thể tiến hóa; tác giả báo tăng tối đa 10,1 điểm DRACO và giảm chi phí tối đa 57%.\n\n## Cơ chế kỹ thuật\n\nSearchEvo khóa sandbox, gateway không cache và judge; cho phép sửa retrieval, evidence memory, loop control và planning. Vòng lặp thử nghiệm trên practice tasks, chẩn đoán từ tín hiệu thực thi và sửa từng lớp trước khi nghiệm thu.\n\n## Ứng dụng\n\nCó thể áp dụng cho research digest bằng cách tối ưu retrieval và dedup trên tập thử riêng, giữ evaluator và nguồn kiểm chứng độc lập.\n\n## Giới hạn\n\nKết quả do tác giả báo cáo trên các backbone cố định; mức cải thiện tối đa không phải mức trung bình. Chưa tái lập độc lập; lượt này xác minh abstract, chưa kiểm toàn bộ ablation.\n\n## Nguồn gốc\n\n- https://arxiv.org/abs/2612.15230\n"
+    },
+    {
+      "record": {
+        "story_id": "artex-aspnet-iis-agentic-attacks-dec2026",
+        "update_id": "initial",
+        "title": "Microsoft cảnh báo tấn công agentic ARTEX: vá lỗi chưa đủ",
+        "event_date": "2026-12-11",
+        "category": "security",
+        "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+        "source_urls": [
+          "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+          "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+        ],
+        "change_summary": "Microsoft báo quan sát khai thác thực tế ASP.NET và IIS, nhấn mạnh kiểm tra compromise và thay khóa bị lộ sau khi vá."
+      },
+      "article_markdown": "# Microsoft cảnh báo tấn công agentic ARTEX: vá lỗi chưa đủ\n\n- Story ID: artex-aspnet-iis-agentic-attacks-dec2026\n- Update ID: initial\n- Ngày nguồn: 2026-12-11\n- Ngày digest: 2026-12-14\n- UTC biên tập (mốc lượt chạy): 2026-12-14T00:42:06Z\n\n## Cái mới\n\nMicrosoft báo quan sát khai thác thực tế ASP.NET và IIS, nhấn mạnh kiểm tra compromise và thay khóa bị lộ sau khi vá.\n\n## Cơ chế kỹ thuật\n\nAgentic offensive frameworks tự điều chỉnh hành vi theo môi trường; Microsoft ghi nhận hoạt động ARTEX trong các vụ khai thác ASP.NET. Khóa ứng dụng bị lộ có thể duy trì rủi ro sau khi vá.\n\n## Ứng dụng\n\nSecOps nên ưu tiên tài sản internet-facing, xác minh bản vá CVE-2026-142748 và CVE-2026-105519, bảo toàn log, điều tra compromise và thay secrets khi cần dưới quy trình ứng phó.\n\n## Giới hạn\n\nQuan sát từ Microsoft, không phải benchmark độc lập hay bằng chứng mọi vụ khai thác đều dùng agent.\n\n## Nguồn gốc\n\n- https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\n- https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/\n"
+    },
+    {
+      "record": {
+        "story_id": "langbot-v4-12-2-dec2026",
+        "update_id": "initial",
+        "title": "LangBot 4.12.2: tiến độ tool calls và trao đổi file với coding agents",
+        "event_date": "2026-12-12",
+        "category": "agent_framework",
+        "canonical_url": "https://github.com/langbot-app/LangBot/releases",
+        "source_urls": [
+          "https://github.com/langbot-app/LangBot/releases"
+        ],
+        "change_summary": "Release bổ sung hiển thị tiến độ tool/retrieval, trao đổi file giữa Runners và coding agents, webhook tương thích Feishu."
+      },
+      "article_markdown": "# LangBot 4.12.2: tiến độ tool calls và trao đổi file với coding agents\n\n- Story ID: langbot-v4-12-2-dec2026\n- Update ID: initial\n- Ngày nguồn: 2026-12-12\n- Ngày digest: 2026-12-14\n- UTC biên tập (mốc lượt chạy): 2026-12-14T00:42:06Z\n\n## Cái mới\n\nRelease bổ sung hiển thị tiến độ tool/retrieval, trao đổi file giữa Runners và coding agents, webhook tương thích Feishu.\n\n## Cơ chế kỹ thuật\n\nRunner kết nối Codex, Claude Code, ACP và remote services để trao đổi file; giao diện chat hiển thị tiến độ truy xuất và gọi công cụ.\n\n## Ứng dụng\n\nCó thể dùng làm lớp tích hợp messaging cho agent nội bộ; cần phân quyền file, kiểm soát webhook và tách session.\n\n## Giới hạn\n\nRelease notes không chứng minh tương thích mọi client, hiệu năng hoặc mức bảo mật production.\n\n## Nguồn gốc\n\n- https://github.com/langbot-app/LangBot/releases\n"
+    }
+  ]
+}
