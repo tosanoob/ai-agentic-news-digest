@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-15T17:00:01.139553+00:00",
+  "as_of": "2026-12-16T10:17:15.256015+00:00",
   "scan_date_ict": "2026-12-16",
   "status": "ok",
-  "raw_rows": 775,
-  "candidate_count": 43,
-  "run_id": 49596550797,
+  "raw_rows": 484,
+  "candidate_count": 47,
+  "run_id": 49773130234,
   "attempt": 1,
-  "manifest": "2026-12-16/49596550797-1/digest-candidates.json",
-  "raw": "2026-12-16/49596550797-1/raw-candidates.jsonl",
-  "raw_sha256": "14b24c640c31b0f497007e9b8dcdd8c3ed969c826ecdb8294b4fa6463eb292d6",
-  "manifest_sha256": "811c5fe6df07086b42dbb8d34e28495d08d343045e37276ca2ffc7449510d39d"
+  "manifest": "2026-12-16/49773130234-1/digest-candidates.json",
+  "raw": "2026-12-16/49773130234-1/raw-candidates.jsonl",
+  "raw_sha256": "038080a2055aec9b1f2ec2e4eb56e07979ea6647b771a839ee6974cff4a8d337",
+  "manifest_sha256": "39bbeec74e3dd94fcc048770aac0c9ad03c70587bc484534318812ddd9c9b1c7"
 }
