@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-18T02:40:07.267810+00:00",
+  "scan_date_ict": "2026-12-18",
+  "status": "ok",
+  "raw_rows": 389,
+  "candidate_count": 43,
+  "run_id": 50211141739,
+  "attempt": 1,
+  "manifest": "2026-12-18/50211141739-1/digest-candidates.json",
+  "raw": "2026-12-18/50211141739-1/raw-candidates.jsonl",
+  "raw_sha256": "8dbfdcafc7a76bb33cb3615efad6f0363ac21e01bb45de29557b7fae373ce8bf",
+  "manifest_sha256": "3117c7eb845551cd5a5fe6967418b2718716f68c60df1c3bd8acfe0d07fd8e37"
+}

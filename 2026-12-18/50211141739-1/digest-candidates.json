@@ -1,0 +1,484 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-18T02:40:07.267810+00:00",
+  "window_start": "2026-12-15T02:40:07.267810+00:00",
+  "scan_date_ict": "2026-12-18",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 0,
+      "matched": 6,
+      "raw_rows": 10,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 4
+      },
+      "shortlisted": 6
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1474,
+      "dated": 1474,
+      "outside_window": 1466,
+      "matched": 4,
+      "raw_rows": 8,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 4
+      },
+      "shortlisted": 4
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 359,
+      "dated": 359,
+      "outside_window": 0,
+      "matched": 136,
+      "raw_rows": 359,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 223,
+        "source_shortlist_cap": 106,
+        "topic_filter": 28
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 944,
+      "dated": 944,
+      "outside_window": 935,
+      "matched": 3,
+      "raw_rows": 9,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 6
+      },
+      "shortlisted": 3
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 22,
+      "matched": 0,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 0
+    }
+  ],
+  "raw_rows": 389,
+  "candidate_count": 43,
+  "candidates": [
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "feed_date": "2026-12-18T00:58:37+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "feed_date": "2026-12-18T00:46:43+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "feed_date": "2026-12-17T22:51:03+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "feed_date": "2026-12-17T21:38:38+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "feed_date": "2026-12-17T17:52:43+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "feed_date": "2026-12-17T17:45:23+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.25603",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Aligning scientific language-model agents at methodological decision points",
+      "url": "https://arxiv.org/abs/2612.25625",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://arxiv.org/abs/2612.25628",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "url": "https://arxiv.org/abs/2612.25630",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.25636",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory",
+      "url": "https://arxiv.org/abs/2612.25641",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+      "url": "https://arxiv.org/abs/2612.25827",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "url": "https://arxiv.org/abs/2612.25837",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+      "url": "https://arxiv.org/abs/2612.25888",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://arxiv.org/abs/2612.25928",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.26007",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+      "url": "https://arxiv.org/abs/2612.26010",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.26013",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions",
+      "url": "https://arxiv.org/abs/2612.26017",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26032",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://arxiv.org/abs/2612.26079",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://arxiv.org/abs/2612.26213",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.26283",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "url": "https://arxiv.org/abs/2612.26367",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "feed_date": "2026-12-17T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "feed_date": "2026-12-17T01:09:56+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "feed_date": "2026-12-17T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "feed_date": "2026-12-16T21:24:56+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "feed_date": "2026-12-16T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "feed_date": "2026-12-15T15:13:08+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "feed_date": "2026-12-15T08:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "feed_date": "2026-12-15T06:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
