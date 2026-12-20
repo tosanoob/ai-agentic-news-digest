@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-20T02:17:42.267593+00:00",
+  "window_start": "2026-12-17T02:17:42.267593+00:00",
+  "scan_date_ict": "2026-12-20",
+  "window_days": 3,
+  "status": "partial",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 0,
+      "matched": 7,
+      "raw_rows": 10,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 7
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1481,
+      "dated": 1481,
+      "outside_window": 1473,
+      "matched": 3,
+      "raw_rows": 8,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 5
+      },
+      "shortlisted": 3
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 0,
+      "dated": 0,
+      "outside_window": 0,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": false,
+      "error": "empty_feed_or_no_parseable_dates",
+      "shortlist_cap": 30,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 96,
+      "matched": 2,
+      "raw_rows": 4,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 2
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 21,
+      "matched": 0,
+      "raw_rows": 4,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 4
+      },
+      "shortlisted": 0
+    }
+  ],
+  "raw_rows": 26,
+  "candidate_count": 12,
+  "candidates": [
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "feed_date": "2026-12-18T19:18:01+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "feed_date": "2026-12-18T18:58:43+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "feed_date": "2026-12-18T13:32:36+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "feed_date": "2026-12-18T11:30:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "feed_date": "2026-12-18T00:58:37+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "feed_date": "2026-12-18T00:46:43+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "feed_date": "2026-12-18T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "feed_date": "2026-12-18T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "feed_date": "2026-12-18T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "feed_date": "2026-12-17T21:38:38+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "feed_date": "2026-12-17T17:52:43+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "feed_date": "2026-12-17T17:45:23+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
