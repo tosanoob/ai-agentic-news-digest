@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-22T04:07:02.250380+00:00",
+  "window_start": "2026-12-19T04:07:02.250380+00:00",
+  "scan_date_ict": "2026-12-22",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 5,
+      "matched": 2,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1487,
+      "dated": 1487,
+      "outside_window": 1482,
+      "matched": 2,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 399,
+      "dated": 399,
+      "outside_window": 0,
+      "matched": 134,
+      "raw_rows": 399,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 265,
+        "topic_filter": 39,
+        "source_shortlist_cap": 104
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 98,
+      "matched": 1,
+      "raw_rows": 2,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 22,
+      "matched": 0,
+      "raw_rows": 3,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 3
+      },
+      "shortlisted": 0
+    }
+  ],
+  "raw_rows": 414,
+  "candidate_count": 35,
+  "candidates": [
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "feed_date": "2026-12-21T22:00:36+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "feed_date": "2026-12-21T17:08:49+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "feed_date": "2026-12-21T14:43:59+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "feed_date": "2026-12-21T06:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "url": "https://arxiv.org/abs/2612.29806",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+      "url": "https://arxiv.org/abs/2612.29820",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+      "url": "https://arxiv.org/abs/2612.29821",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "url": "https://arxiv.org/abs/2612.29823",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+      "url": "https://arxiv.org/abs/2612.29911",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.29957",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+      "url": "https://arxiv.org/abs/2612.29963",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+      "url": "https://arxiv.org/abs/2612.29976",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Steel Torrent in the Renaissance: Learning Empire Development in Balanced Civilization VI",
+      "url": "https://arxiv.org/abs/2612.30046",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30089",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Harnessing Frontier Models for Closed-Loop Driving",
+      "url": "https://arxiv.org/abs/2612.30158",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+      "url": "https://arxiv.org/abs/2612.30162",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+      "url": "https://arxiv.org/abs/2612.30197",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports",
+      "url": "https://arxiv.org/abs/2612.30330",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
+      "url": "https://arxiv.org/abs/2612.30384",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "https://arxiv.org/abs/2612.30481",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.30546",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+      "url": "https://arxiv.org/abs/2612.30580",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+      "url": "https://arxiv.org/abs/2612.30616",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot",
+      "url": "https://arxiv.org/abs/2612.30628",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
+      "url": "https://arxiv.org/abs/2612.30658",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
+      "url": "https://arxiv.org/abs/2612.30753",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "url": "https://arxiv.org/abs/2612.30761",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+      "url": "https://arxiv.org/abs/2612.30797",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
+      "url": "https://arxiv.org/abs/2612.30825",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+      "url": "https://arxiv.org/abs/2612.30897",
+      "feed_date": "2026-12-21T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "feed_date": "2026-12-21T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
