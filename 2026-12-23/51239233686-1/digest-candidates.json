@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-23T03:36:50.013194+00:00",
+  "window_start": "2026-12-20T03:36:50.013194+00:00",
+  "scan_date_ict": "2026-12-23",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 3,
+      "matched": 2,
+      "raw_rows": 7,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 5
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1490,
+      "dated": 1490,
+      "outside_window": 1482,
+      "matched": 2,
+      "raw_rows": 8,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 6
+      },
+      "shortlisted": 2
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 910,
+      "dated": 910,
+      "outside_window": 0,
+      "matched": 316,
+      "raw_rows": 910,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 594,
+        "topic_filter": 81,
+        "source_shortlist_cap": 286
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 98,
+      "matched": 1,
+      "raw_rows": 2,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 21,
+      "matched": 0,
+      "raw_rows": 4,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 4
+      },
+      "shortlisted": 0
+    }
+  ],
+  "raw_rows": 931,
+  "candidate_count": 35,
+  "candidates": [
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+      "url": "https://arxiv.org/abs/2612.31632",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+      "url": "https://arxiv.org/abs/2612.31742",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "url": "https://arxiv.org/abs/2612.31743",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Prompt Injection That Survives Recovery in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.31782",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+      "url": "https://arxiv.org/abs/2612.31800",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+      "url": "https://arxiv.org/abs/2612.31832",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation",
+      "url": "https://arxiv.org/abs/2612.31847",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+      "url": "https://arxiv.org/abs/2612.31884",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
+      "url": "https://arxiv.org/abs/2612.31885",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+      "url": "https://arxiv.org/abs/2612.31936",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://arxiv.org/abs/2612.31967",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.32030",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
+      "url": "https://arxiv.org/abs/2612.32088",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "R2GSkills: Circuit Dataset Construction Harness with Repair Knowledge",
+      "url": "https://arxiv.org/abs/2612.32188",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development",
+      "url": "https://arxiv.org/abs/2612.32220",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Runtime Intervention for Reliable Coding Agents",
+      "url": "https://arxiv.org/abs/2612.32257",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+      "url": "https://arxiv.org/abs/2612.32309",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+      "url": "https://arxiv.org/abs/2612.32310",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "url": "https://arxiv.org/abs/2612.32326",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+      "url": "https://arxiv.org/abs/2612.32345",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "url": "https://arxiv.org/abs/2612.32416",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "VibeArena: Self-Evolving Executable Worlds for Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.32424",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
+      "url": "https://arxiv.org/abs/2612.32428",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Lifted Goal-Directed Causal Reasoning over Relational Models",
+      "url": "https://arxiv.org/abs/2612.32433",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+      "url": "https://arxiv.org/abs/2612.32598",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?",
+      "url": "https://arxiv.org/abs/2612.32716",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents",
+      "url": "https://arxiv.org/abs/2612.32722",
+      "feed_date": "2026-12-22T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "feed_date": "2026-12-21T22:00:36+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "feed_date": "2026-12-21T17:08:49+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "feed_date": "2026-12-21T14:43:59+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "feed_date": "2026-12-21T06:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "openai",
+      "primary_feed": true,
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "feed_date": "2026-12-21T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
