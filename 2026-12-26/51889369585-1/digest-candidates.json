@@ -1,0 +1,379 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-26T03:18:23.930659+00:00",
+  "window_start": "2026-12-23T03:18:23.930659+00:00",
+  "scan_date_ict": "2026-12-26",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 8,
+      "matched": 1,
+      "raw_rows": 2,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 1
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1492,
+      "dated": 1492,
+      "outside_window": 1492,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 401,
+      "dated": 401,
+      "outside_window": 0,
+      "matched": 146,
+      "raw_rows": 401,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 255,
+        "topic_filter": 33,
+        "source_shortlist_cap": 116
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 100,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 24,
+      "matched": 1,
+      "raw_rows": 1,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 1
+    }
+  ],
+  "raw_rows": 404,
+  "candidate_count": 32,
+  "candidates": [
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "url": "https://arxiv.org/abs/2612.40075",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+      "url": "https://arxiv.org/abs/2612.40123",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Agentic AI in Project Management",
+      "url": "https://arxiv.org/abs/2612.40131",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+      "url": "https://arxiv.org/abs/2612.40230",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+      "url": "https://arxiv.org/abs/2612.40251",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "url": "https://arxiv.org/abs/2612.40269",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "url": "https://arxiv.org/abs/2612.40277",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+      "url": "https://arxiv.org/abs/2612.40302",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.40308",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+      "url": "https://arxiv.org/abs/2612.40338",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+      "url": "https://arxiv.org/abs/2612.40340",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+      "url": "https://arxiv.org/abs/2612.40341",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+      "url": "https://arxiv.org/abs/2612.40356",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.40391",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "url": "https://arxiv.org/abs/2612.40453",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "url": "https://arxiv.org/abs/2612.40487",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "url": "https://arxiv.org/abs/2612.40565",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability",
+      "url": "https://arxiv.org/abs/2612.40568",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+      "url": "https://arxiv.org/abs/2612.40577",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "From Security to Safety: Towards Non-Adversarial Risks of AI Agents",
+      "url": "https://arxiv.org/abs/2612.40619",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "url": "https://arxiv.org/abs/2612.40629",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+      "url": "https://arxiv.org/abs/2612.40671",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Authorization-Preserving Context for AI Agents",
+      "url": "https://arxiv.org/abs/2612.40743",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+      "url": "https://arxiv.org/abs/2612.40763",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
+      "url": "https://arxiv.org/abs/2612.40776",
+      "feed_date": "2026-12-25T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "github-changelog",
+      "primary_feed": true,
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "feed_date": "2026-12-24T19:35:18+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "feed_date": "2026-12-25T15:10:08+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
