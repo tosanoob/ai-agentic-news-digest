@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-29T04:53:11.365809+00:00",
+  "window_start": "2026-12-26T04:53:11.365809+00:00",
+  "scan_date_ict": "2026-12-29",
+  "window_days": 3,
+  "status": "partial",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 9,
+      "matched": 0,
+      "raw_rows": 1,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 0
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1492,
+      "dated": 1492,
+      "outside_window": 1492,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 0,
+      "dated": 0,
+      "outside_window": 0,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": false,
+      "error": "empty_feed_or_no_parseable_dates",
+      "shortlist_cap": 30,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 100,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 24,
+      "matched": 1,
+      "raw_rows": 1,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 1
+    }
+  ],
+  "raw_rows": 2,
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "feed_date": "2026-12-27T14:37:41+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
