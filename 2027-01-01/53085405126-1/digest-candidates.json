@@ -1,0 +1,406 @@
+{
+  "schema_version": 2,
+  "as_of": "2027-01-01T03:58:46.968914+00:00",
+  "window_start": "2026-12-29T03:58:46.968914+00:00",
+  "scan_date_ict": "2027-01-01",
+  "window_days": 3,
+  "status": "ok",
+  "ledger_ok": true,
+  "sources": [
+    {
+      "source": "github-changelog",
+      "feed_url": "https://github.blog/changelog/feed/",
+      "primary_feed": true,
+      "total": 10,
+      "dated": 10,
+      "outside_window": 10,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "openai",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "primary_feed": true,
+      "total": 1492,
+      "dated": 1492,
+      "outside_window": 1492,
+      "matched": 0,
+      "raw_rows": 0,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 0
+    },
+    {
+      "source": "arxiv-ai",
+      "feed_url": "https://rss.arxiv.org/rss/cs.AI",
+      "primary_feed": true,
+      "total": 333,
+      "dated": 333,
+      "outside_window": 0,
+      "matched": 115,
+      "raw_rows": 333,
+      "ok": true,
+      "shortlist_cap": 30,
+      "flags": {
+        "arxiv_topic_filter": 218,
+        "topic_filter": 30,
+        "source_shortlist_cap": 85
+      },
+      "shortlisted": 30
+    },
+    {
+      "source": "huggingface",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "primary_feed": true,
+      "total": 100,
+      "dated": 100,
+      "outside_window": 99,
+      "matched": 1,
+      "raw_rows": 1,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {},
+      "shortlisted": 1
+    },
+    {
+      "source": "lobsters-ai",
+      "feed_url": "https://lobste.rs/t/ai.rss",
+      "primary_feed": false,
+      "total": 25,
+      "dated": 25,
+      "outside_window": 20,
+      "matched": 4,
+      "raw_rows": 5,
+      "ok": true,
+      "shortlist_cap": 20,
+      "flags": {
+        "topic_filter": 1
+      },
+      "shortlisted": 4
+    }
+  ],
+  "raw_rows": 339,
+  "candidate_count": 35,
+  "candidates": [
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "url": "https://arxiv.org/abs/2612.47526",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "url": "https://arxiv.org/abs/2612.47560",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+      "url": "https://arxiv.org/abs/2612.47611",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "url": "https://arxiv.org/abs/2612.47713",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+      "url": "https://arxiv.org/abs/2612.47747",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SQLAct: SQL as the Action Space for Web Agents",
+      "url": "https://arxiv.org/abs/2612.47759",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "VTETree: Mitigating Tool Unawareness of VLM-Based Agents via Visual-Centric Tool-Evidence Tree",
+      "url": "https://arxiv.org/abs/2612.47801",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "AoR: Always-on Real-world Environments from Everyday Occupational Workflows",
+      "url": "https://arxiv.org/abs/2612.47814",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Scaling by Stacking: From Repository History to ML System Design Tasks",
+      "url": "https://arxiv.org/abs/2612.47838",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+      "url": "https://arxiv.org/abs/2612.47866",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
+      "url": "https://arxiv.org/abs/2612.47877",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "SoulStage: Interactive AI Companions in a Simulated Society",
+      "url": "https://arxiv.org/abs/2612.47907",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Strategic Perspective Activation in Argumentation: Removal versus Reversal of Blocked Attacks",
+      "url": "https://arxiv.org/abs/2612.47918",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+      "url": "https://arxiv.org/abs/2612.48039",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48111",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "BeyondHit: Training a Reference-Guided Agent for Product Grid Advertising with DC-GRPO",
+      "url": "https://arxiv.org/abs/2612.48115",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Uncertainty-Aware Risk Control for AI Agents",
+      "url": "https://arxiv.org/abs/2612.48205",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Automating Planning Research with AI Agents",
+      "url": "https://arxiv.org/abs/2612.48240",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+      "url": "https://arxiv.org/abs/2612.48259",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "https://arxiv.org/abs/2612.48281",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "ChemScientistBench: can AI agents work as computational chemists?",
+      "url": "https://arxiv.org/abs/2612.48285",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+      "url": "https://arxiv.org/abs/2612.48363",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Can LLM agents collaborate rationally under a budget?",
+      "url": "https://arxiv.org/abs/2612.48433",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "arxiv-ai",
+      "primary_feed": true,
+      "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
+      "url": "https://arxiv.org/abs/2612.48435",
+      "feed_date": "2026-12-31T05:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "huggingface",
+      "primary_feed": true,
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "feed_date": "2026-12-30T00:00:00+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "feed_date": "2026-12-31T16:59:06+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "feed_date": "2026-12-30T08:09:29+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "feed_date": "2026-12-29T18:32:36+00:00",
+      "flags": [],
+      "shortlisted": true
+    },
+    {
+      "source": "lobsters-ai",
+      "primary_feed": false,
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "feed_date": "2026-12-29T17:48:51+00:00",
+      "flags": [],
+      "shortlisted": true
+    }
+  ]
+}
